@@ -1,0 +1,29 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Others
+*.swp
+*.tmp
+*.bak
+*.ncb
+*.cache
+*.pdb
+*.mdb
+
+# Rider
+.idea/
+*.sln.iml

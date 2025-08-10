@@ -1,0 +1,6 @@
+@MostBorrowedBookApi_HostAddress = http://localhost:5127
+
+GET {{MostBorrowedBookApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
